@@ -1,0 +1,122 @@
+/*fondos y Fuentes*/
+body {
+    background-color: #fff3e0;
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/*Titulos Principales*/
+h1 {
+    color: #8e44ad;
+    text-align: center;
+}
+
+/* Titulos Secundarios*/
+h2 {
+    color: #2980b9;
+    border-bottom: 2px solid #2980b9;
+    padding-bottom: 5px;
+}
+
+/*Parrafos*/
+p {color: #555;
+    font-size: 16px;
+}
+
+/* Enlaces*/
+a {color: #e74c3c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Imagen */
+img {
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,2);
+    width: 100px;
+}
+
+/* Boton Escribeme*/
+.mi-boton {
+    background-color: #8e44ad;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Efecto hover en el boton*/
+.mi-boton:hover {
+    background-color: #6c3483;
+    transform: scale(1.05);
+    transition: 1.3s;
+}
+
+/* Tarjeta */
+.Tarjeta {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 1);
+    margin-top: 10px;
+}
+
+.boton-color {
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.boton-color:hover {
+    background-color: #1a5276;
+    transition: 0.3s;
+}
+
+.boton-hablame {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.boton-hablame:hover {
+    background-color: chocolate;
+    transform: scale(1.05);
+    transition: 1.3s;
+}
+
+.input-tarea {
+    padding: 10px;
+    width: 60%;
+    border: 1px solid #2980b9;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.boton-agregar {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.boton-agregar:hover {
+    background-color: #1e8449;
+    transition: 0.3s;
+}
